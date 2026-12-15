@@ -1,10 +1,9 @@
 class Solution:
     def resultArray(self, nums: List[int]) -> List[int]:
-        arr1,arr2=[0],[0]
-        arr1[0],arr2[0]=nums[0],nums[1]
+        A=([nums[0]],[nums[1]])
         for j in nums[2:]:
-            if arr1[-1]>arr2[-1]:
-                arr1.append(j)
+            if A[0][-1]>A[1][-1]:
+                A[0].append(j)
             else :
-                arr2.append(j)
-        return arr1+ arr2
+                A[1].append(j)
+        return A[0]+A[1]
