@@ -3,4 +3,4 @@ class Solution:
         l=len(nums)
         if l<3:
             return l
-        return 2**max(nums).bit_length()
+        return 2**l.bit_length()
